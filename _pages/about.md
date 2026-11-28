@@ -46,11 +46,11 @@ Jiahuan Cheng\*, Zhiyi Li\*, **Tian Xia**\*, Ruojin Cai, Yilun Du, Qianqian Wang
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/ranking-pe.png' alt="Ranking-PE overview of multimodal clinical diagnosis and ranking-aware evaluation" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Ranking-PE: Ranking-Aware Prompt Optimization for Multimodal Clinical Diagnosis](https://ranking-pe.github.io/)
+[Ranking-PE: Ranking-Aware Prompt Evolution for Clinical Vision–Language Models](https://ranking-pe.github.io/)
 
 **Tian Xia**, Minghao Liu, Yiqing Liang, Laixi Shi, Jiayun Wang
 
-\[[**Project**](https://ranking-pe.github.io/)\]\[[**Arxiv**](https://arxiv.org/abs/2609.40361)\]\[[**Paper**](https://arxiv.org/pdf/2609.40361)\]
+\[[**Project**](https://ranking-pe.github.io/)\]\[[**Arxiv**](https://arxiv.org/abs/2609.40361)\]\[[**Paper**](https://ranking-pe.github.io/assets/paper.pdf)\]
 </div>
 </div>
 
