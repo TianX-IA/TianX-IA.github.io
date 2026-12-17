@@ -17,18 +17,14 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I'm Tian Xia, a master's student in CSE at Harvard University, working with Prof. [Qianqian Wang](https://qianqianwang68.github.io/). Previously, I graduated from the University of Michigan, Ann Arbor, with majors in Honors Math, Honors CS, and DS, where I worked with Prof. [Joyce Chai](https://web.eecs.umich.edu/~chaijy/) at the [SLED Lab](https://sled.eecs.umich.edu/). Outside of research, I enjoy skiing, karting, and flying to different cities to explore.
+Hi, I'm Tian Xia, a master's student in Computational Science and Engineering at Harvard University, where I work with Prof. [Qianqian Wang](https://qianqianwang68.github.io/) and Prof. [Yilun Du](https://yilundu.github.io/). I earned my B.S. in Honors Computer Science, Honors Mathematics, and Data Science at the University of Michigan, Ann Arbor, where Prof. [Joyce Chai](https://web.eecs.umich.edu/~chaijy/) advised my honors thesis at the [SLED Lab](https://sled.eecs.umich.edu/). Outside of research, I enjoy skiing, karting, and flying to different cities to explore.
 
 
 # Research
 
-My research interests focus on *3D understanding*, *generative AI*, and *embodied agents*, emphasizing scalable systems and cross-modal representations. I aim to develop machine learning systems that integrate vision, language, and spatial information to understand and model the physical world, enabling self-evolving agents to improve through interaction and feedback.
+I study how visual models represent the structure and motion of the physical world. I started with video generation, where an object can change appearance from frame to frame even when each frame looks plausible. That led me to 3D reconstruction from unposed images and then to tracking how objects move in world coordinates, even when the camera is moving. I'm interested in how robots can use those motion cues to manipulate unfamiliar objects and update what they know through interaction.
 
-Over time, my interests have expanded to encompass a broader range of topics, including computer vision, multimodal learning, and robotics. My current focus areas include:
-
-- *Visual and spatial understanding*: 3D reconstruction, recognition, and motion understanding.
-- *Generative modeling*: Video generation and cross-modal synthesis.
-- *Multimodal and self-evolving agents*: Multimodal reasoning and strategy refinement through feedback.
+I also study how feedback shapes what multimodal models learn. In clinical vision–language modeling, I ask how feedback can help a model rank patients with a condition above those without it using chest X-rays and health records.
 
 # Publications 
 
@@ -38,6 +34,8 @@ Over time, my interests have expanded to encompass a broader range of topics, in
 [MoSE3: Learning World-Space SE(3) at Every Pixel](https://mose3-tracker.github.io/)
 
 Jiahuan Cheng\*, Zhiyi Li\*, **Tian Xia**\*, Ruojin Cai, Yilun Du, Qianqian Wang
+
+MoSE3 estimates per-pixel 3D rotation and translation in world coordinates from a single video. I built the Art-Kubric simulation pipeline for articulated motion and led benchmark design and data-mixture ablations.
 
 \[[**Project**](https://mose3-tracker.github.io/)\]\[[**Arxiv**](https://arxiv.org/abs/2610.03716)\]\[[**Paper**](https://arxiv.org/pdf/2610.03716)\]\[[**Code**](https://github.com/mose3-tracker/MoSE3)\]
 </div>
@@ -50,6 +48,8 @@ Jiahuan Cheng\*, Zhiyi Li\*, **Tian Xia**\*, Ruojin Cai, Yilun Du, Qianqian Wang
 
 **Tian Xia**, Minghao Liu, Yiqing Liang, Laixi Shi, Jiayun Wang
 
+I developed pairwise feedback for prompt evolution to improve disease ranking when positive cases are rare and evaluated it using patient-disjoint data.
+
 \[[**Project**](https://ranking-pe.github.io/)\]\[[**Arxiv**](https://arxiv.org/abs/2609.40361)\]\[[**Paper**](https://ranking-pe.github.io/assets/paper.pdf)\]
 </div>
 </div>
@@ -59,7 +59,9 @@ Jiahuan Cheng\*, Zhiyi Li\*, **Tian Xia**\*, Ruojin Cai, Yilun Du, Qianqian Wang
   
 [SAB3R: Semantic-Augmented Backbone in 3D Reconstruction](https://uva-computer-vision-lab.github.io/sab3r/)
 
-Xuweiyi Chen\*, **Tian Xia**\*, Sihan XU, Jianing Yang, Joyce Chai, Zezhou Cheng
+Xuweiyi Chen\*, **Tian Xia**\*, Sihan Xu, Jianing Yang, Joyce Chai, Zezhou Cheng
+
+We distilled semantic features from 2D vision models into a 3D reconstruction model. I designed the Map-and-Locate evaluation to test whether the reconstructed scenes support locating objects described in natural language.
 
 \[[**Project**](https://uva-computer-vision-lab.github.io/sab3r/)\]\[[**Arxiv**](https://www.arxiv.org/abs/2506.02112)\]\[[**Paper**](https://arxiv.org/pdf/2506.02112)\]\[[**Code**](https://github.com/UVA-Computer-Vision-Lab/sab-3r)\]\[[**Poster**](/assets/posters/sab3r-poster.pdf)\]
 </div>
@@ -72,6 +74,8 @@ Xuweiyi Chen\*, **Tian Xia**\*, Sihan XU, Jianing Yang, Joyce Chai, Zezhou Cheng
 
 **Tian Xia**\*, Xuweiyi Chen\*, Sihan Xu
 
+We used training-free attention control to keep objects recognizable across generated video frames while preserving motion. I designed the evaluation to measure appearance consistency and motion separately.
+
 \[[**Project**](https://unified-attention-control.github.io/)\]\[[**Arxiv**](https://arxiv.org/abs/2403.02332)\]\[[**Paper**](https://arxiv.org/pdf/2403.02332)\]\[[**OpenReview**](https://openreview.net/forum?id=x2uFJ79OjK)\]\[[**Code**](https://github.com/XuweiyiChen/UniCtrl)\]
 </div>
 </div>
@@ -83,9 +87,9 @@ Xuweiyi Chen\*, **Tian Xia**\*, Sihan XU, Jianing Yang, Joyce Chai, Zezhou Cheng
 - *2023, 2024:* M.S. Keeler Department of Mathematics Merit Scholarships
 - *2022, 2023:* University Honors
 
-# Educations
-- *2025.08 - now*, S.M. in Computational Science and Engineering, Harvard University
-- *2022.09 - 2025.05*, B.S. in Honors Mathematics, Honors Computer Science and Data Science, University of Michigan, Ann Arbor
+# Education {#educations}
+- *Aug. 2025 – Present*, S.M. in Computational Science and Engineering, Harvard University (cross-registered at MIT)
+- *Aug. 2022 – May 2025*, B.S. in Honors Computer Science, Honors Mathematics, and Data Science, University of Michigan, Ann Arbor
 
 # Talks
 - *2024.10*, Open Vocabulary 3D Querying with Unposed Images @ SLED.
