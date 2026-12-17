@@ -17,18 +17,12 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I'm Tian Xia, a master's student in CSE at Harvard University, working with Prof. [Qianqian Wang](https://qianqianwang68.github.io/). Previously, I graduated from the University of Michigan, Ann Arbor, with majors in Honors Math, Honors CS, and DS, where I worked with Prof. [Joyce Chai](https://web.eecs.umich.edu/~chaijy/) at the [SLED Lab](https://sled.eecs.umich.edu/). Outside of research, I enjoy skiing, karting, and flying to different cities to explore.
+Hi, I'm Tian Xia, a master's student in CSE at Harvard University, working with Prof. [Qianqian Wang](https://qianqianwang68.github.io/) and Prof. [Yilun Du](https://yilundu.github.io/). Previously, I graduated from the University of Michigan, Ann Arbor, with majors in Honors Math, Honors CS, and DS. At Michigan, I worked with Prof. [Joyce Chai](https://web.eecs.umich.edu/~chaijy/) at the [SLED Lab](https://sled.eecs.umich.edu/) and collaborated with Prof. [Zezhou Cheng](https://www.cs.virginia.edu/~zc3bp/). Outside of research, I enjoy skiing, karting, and flying to different cities to explore.
 
 
 # Research
 
-My research interests focus on *3D understanding*, *generative AI*, and *embodied agents*, emphasizing scalable systems and cross-modal representations. I aim to develop machine learning systems that integrate vision, language, and spatial information to understand and model the physical world, enabling self-evolving agents to improve through interaction and feedback.
-
-Over time, my interests have expanded to encompass a broader range of topics, including computer vision, multimodal learning, and robotics. My current focus areas include:
-
-- *Visual and spatial understanding*: 3D reconstruction, recognition, and motion understanding.
-- *Generative modeling*: Video generation and cross-modal synthesis.
-- *Multimodal and self-evolving agents*: Multimodal reasoning and strategy refinement through feedback.
+I am interested in **3D vision, generative modeling, and robotics**. My current research focuses on understanding, modeling, and generating the **structure and motion** of the physical world, and on how multimodal models improve through experience. My long-term goal is to build intelligent systems that integrate **visual, linguistic, and spatial information** to perceive, reason about, and act in the physical world while continually learning from **interaction and feedback**.
 
 # Publications 
 
