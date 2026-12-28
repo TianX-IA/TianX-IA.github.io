@@ -162,6 +162,4 @@ Xuweiyi Chen\*, **Tian Xia**\*, Sihan XU, Jianing Yang, Joyce Chai, Zezhou Cheng
 </div>
 </div> 
 
-<div style="display: none;">
-<script id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=jSVQsNl_WTQOEsoRIVC7eJsHmpyYULYZ6fPpiVoVEJQ&amp;cl=ffffff&amp;w=a"></script>
-</div>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="a5315fd0-40eb-4d49-bf1a-9c6a8667d89d"></script>
