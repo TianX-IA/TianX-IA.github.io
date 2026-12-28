@@ -163,5 +163,5 @@ Xuweiyi Chen\*, **Tian Xia**\*, Sihan XU, Jianing Yang, Joyce Chai, Zezhou Cheng
 </div> 
 
 <div style="display: none;">
-<a href="https://clustrmaps.com/site/1c3xy"  title="ClustrMaps"><img src="//www.clustrmaps.com/map_v2.png?d=KGoDhh2MGlq2_aRXVHwc96dxN6LKB_mtZnT3ozSASwQ&cl=ffffff" /></a>
+<img src="https://mapmyvisitors.com/map.png?d=jSVQsNl_WTQOEsoRIVC7eJsHmpyYULYZ6fPpiVoVEJQ&amp;cl=ffffff" width="1" height="1" alt="" />
 </div>
