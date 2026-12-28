@@ -163,5 +163,5 @@ Xuweiyi Chen\*, **Tian Xia**\*, Sihan XU, Jianing Yang, Joyce Chai, Zezhou Cheng
 </div> 
 
 <div style="display: none;">
-<img src="https://mapmyvisitors.com/map.png?d=jSVQsNl_WTQOEsoRIVC7eJsHmpyYULYZ6fPpiVoVEJQ&amp;cl=ffffff" width="1" height="1" alt="" />
+<script id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=jSVQsNl_WTQOEsoRIVC7eJsHmpyYULYZ6fPpiVoVEJQ&amp;cl=ffffff&amp;w=a"></script>
 </div>
