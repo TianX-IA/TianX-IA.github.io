@@ -33,7 +33,7 @@ I am interested in **3D vision, generative modeling, and robotics**. My current 
 
 Jiahuan Cheng\*, Zhiyi Li\*, **Tian Xia**\*, Ruojin Cai, Yilun Du, Qianqian Wang
 
-\[[**Project**](https://mose3-tracker.github.io/)\]\[[**Arxiv**](https://arxiv.org/abs/2610.03716)\]\[[**Paper**](https://arxiv.org/pdf/2610.03716)\]\[[**Code**](https://github.com/mose3-tracker/MoSE3)\]
+\[[**Project**](https://mose3-tracker.github.io/)\]\[[**Arxiv**](https://arxiv.org/abs/2610.03716)\]\[[**Paper**](https://arxiv.org/pdf/2610.03716)\]\[[**Code**](https://github.com/mose3-tracker/MoSE3)\]\[[**Poster**](/assets/posters/MoSE3-poster.pdf)\]
 </div>
 </div>
 
